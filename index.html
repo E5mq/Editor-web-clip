@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- PWA / iOS「ホーム画面に追加」でアプリ表示にするための設定 -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Slide Editor" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Slide Chart Editor</title>
+    <meta name="description" content="Unofficial independent Slide chart editor (Web / PWA) compatible with .mc and .mcz chart formats." />
+    <meta property="og:title" content="Slide Chart Editor" />
+    <meta property="og:description" content="Unofficial independent Slide chart editor (Web / PWA) compatible with .mc and .mcz chart formats." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <!-- JS読み込み前の待機画面：Reactが描画するまでの間も免責を表示する -->
+    <div id="root">
+      <div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#000;color:#fff;font-family:sans-serif;text-align:center;padding:30px;box-sizing:border-box;">
+        <div style="font-size:30px;font-weight:700;font-family:monospace;">Slide Chart Editor</div>
+        <div style="font-size:14px;color:rgba(255,255,255,0.6);">読み込み中…</div>
+        <div style="font-size:12px;line-height:1.6;color:rgba(255,255,255,0.78);max-width:520px;">
+          非公式の二次創作ツールです。公式開発者（Malody）とは関係ありません。
+          <br />元となったソース：github.com/sekanndopuro-code/Editor-web（GNU GPL v3.0 or later）
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
